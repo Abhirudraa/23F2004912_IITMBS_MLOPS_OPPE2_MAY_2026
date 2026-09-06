@@ -1,0 +1,14 @@
+feature,type,metric,statistic,p_value,drift_detected
+age,numeric,KS,0.0948,0.474,NO
+gender,categorical,max_proportion_difference,0.0068,,NO
+cp,numeric,KS,0.0281,1.0,NO
+trestbps,numeric,KS,0.082,0.6625,NO
+chol,numeric,KS,0.1109,0.2883,NO
+fbs,numeric,KS,0.0315,1.0,NO
+restecg,numeric,KS,0.0249,1.0,NO
+thalach,numeric,KS,0.0565,0.9588,NO
+exang,numeric,KS,0.0333,1.0,NO
+oldpeak,numeric,KS,0.0502,0.9854,NO
+slope,numeric,KS,0.0314,1.0,NO
+ca,numeric,KS,0.0176,1.0,NO
+thal,numeric,KS,0.0739,0.7734,NO

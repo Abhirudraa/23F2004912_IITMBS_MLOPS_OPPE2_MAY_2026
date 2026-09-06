@@ -1,0 +1,6 @@
+metric,value
+demographic_parity_difference,0.33333333333333337
+equalized_odds_difference,0.38461538461538464
+selection_rate_range,0.33333333333333337
+tpr_range,0.1428571428571429
+fpr_range,0.38461538461538464
